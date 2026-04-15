@@ -1,7 +1,7 @@
 compatible with Python version 3.10 
 1.Create a virtual env
-->   python -m venv venv
-->   venv\Scripts\activate
+   1. python -m venv venv
+   2. venv\Scripts\activate
 
 2.Install all the dependencies 
  1. pip install opencv-python==4.8.1.78
